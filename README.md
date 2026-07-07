@@ -84,22 +84,10 @@ QA Engineer with **3+ years** across manual and automated testing. As the **firs
 
 ### 📌 Featured Projects
 
+- **[Dokven](https://dokven.com)** 🔒 — Dokven is a single web app that lets you map your own user-journeys on a canvas, runs 10 testing tools against any live URL, plus a token-metered billing system, saved history, and shareable reports. (private repo · live at dokven.com).
 - **[Portfolio](https://profile.fuzail.workers.dev)** — Personal site built with React, TypeScript & Tailwind CSS.
 - **TaskBox** — Task management web app (ReactJS) for creating, organizing, and tracking tasks.
 - **WeatherMaster** — Real-time weather app integrating the OpenWeatherMap API.
-
----
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Fuzail-khan&show_icons=true&theme=tokyonight&hide_border=true" alt="stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fuzail-khan&layout=compact&theme=tokyonight&hide_border=true" alt="top langs"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Fuzail-khan&theme=tokyonight&hide_border=true" alt="streak"/>
-</p>
 
 ---
 
